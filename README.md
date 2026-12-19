@@ -1,5 +1,7 @@
 ## Implementation of the Swing Algorithm for Substitute Product Recommendation in Python
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 My attempt at implementing [Large Scale Product Graph Construction for Recommendation in E-commerce](https://arxiv.org/abs/2010.05525).
 
 A very high-level idea of what the Swing algorithm tries to capture:
